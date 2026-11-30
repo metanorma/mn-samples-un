@@ -20,12 +20,11 @@ gem "metanorma-ieee", github: "metanorma/metanorma-ieee", branch: "main"
 gem "metanorma-iho", github: "metanorma/metanorma-iho", branch: "main"
 gem "metanorma-bipm", github: "metanorma/metanorma-bipm", branch: "main"
 gem "metanorma-iec", github: "metanorma/metanorma-iec", branch: "main"
-gem "metanorma-jis", github: "metanorma/metanorma-jis", branch: "main"
+gem "metanorma-jis", "~> 1.2" # released line is the twitter_cldr-free rhoella engine; git main still requires relaton-render
 gem "debug"
 
-gem "moxml", "0.5.153"
+gem "moxml", "~> 0.6"
 
-gem "relaton-render", "= 3.0.0"
 gem "pubid", "~> 2.0" # 2.0.0 released; the git source now carries the 2.1 pre line
 
 gem "metanorma-iso", git: "https://github.com/metanorma/metanorma-iso", branch: "main"
