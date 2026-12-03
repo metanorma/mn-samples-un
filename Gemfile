@@ -2,7 +2,7 @@ source "https://rubygems.org"
 
 # canonical core stack: git main (released isodoc/standoc cap relaton-render < 2,
 # blocking the render-3x line the fleet compiles on)
-gem "metanorma-cli", git: "https://github.com/metanorma/metanorma-cli", branch: "main"
+gem "metanorma-cli"
 gem "metanorma-core", git: "https://github.com/metanorma/metanorma-core", branch: "main"
 gem "ffi"
 gem "html2doc", git: "https://github.com/metanorma/html2doc", branch: "main"
